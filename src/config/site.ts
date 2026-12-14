@@ -15,5 +15,5 @@ export const siteConfig = {
     'Olá! Vim pelo site e gostaria de conversar sobre melhoria de processos e organização na minha empresa.',
   contactEndpoint: env.VITE_CONTACT_ENDPOINT || '',
   /** Caminho da foto profissional em /public (ex.: '/images/foto-profissional.jpg'). */
-  aboutPhoto: '/public/images/foto-profissional.jpg.jpeg',
+  aboutPhoto: '/public/images/foto-profissional.jpeg',
 };
