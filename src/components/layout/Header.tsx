@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Menu, MessageCircle, Settings, X } from 'lucide-react';
+import { Menu, MessageCircle, X } from 'lucide-react';
 import { siteConfig } from '@/config/site';
 import { navItems } from '@/data/content';
 import { whatsappUrl } from '@/lib/whatsapp';
