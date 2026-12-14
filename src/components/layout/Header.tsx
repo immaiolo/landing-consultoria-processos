@@ -26,7 +26,7 @@ export default function Header() {
       </a>
       <Container className="flex h-20 items-center justify-between gap-4">
         <a href="#inicio" className="flex items-center gap-2.5 font-semibold text-navy-950">
-  <img src="public/images/logo.png" alt="" className="h-20 w-20" />
+  <img src="/images/logo.png" alt="" className="h-20 w-20" />
   {siteConfig.name}
 </a>
 
