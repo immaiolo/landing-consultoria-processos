@@ -70,13 +70,20 @@ export const differentials = [
 ];
 
 // TODO: substituir pelo texto definitivo da seção "Sobre mim".
-export const about = {
+export interface Credential {
+  text: string;
+  /** 'estudo' mostra o ícone de formatura; 'trabalho' mostra o capacete. */
+  kind: 'estudo' | 'trabalho';
+}
+
+export const about: { paragraphs: string[]; credentials: Credential[] } = {
   paragraphs: [
-    'Formação em Processos de Produção pela FATEC-SP e experiência prática no ambiente industrial e no chão de fábrica.',
-    'Texto definitivo a ser inserido.',
-  ],
+  'Tenho formação em Processos de Produção pela FATEC-SP e experiência prática no ambiente industrial, no dia a dia do chão de fábrica.',
+  'Uso esse conhecimento, com o apoio de ferramentas de inteligência artificial, para ajudar pequenas empresas a enxergar problemas, organizar a operação e tomar decisões melhores.',
+],
   credentials: [
-    'Processos de Produção — FATEC-SP',
-    'Experiência prática em ambiente industrial e chão de fábrica',
+    { text: 'Processos de Produção — FATEC-SP', kind: 'estudo' },
+    { text: 'MBA em Gestão de Negócios com IA — CAMPUS HIGIENÓPOLIS - em andamento', kind: 'estudo' },
+    { text: 'Experiência prática em ambiente industrial e chão de fábrica', kind: 'trabalho' },
   ],
 };

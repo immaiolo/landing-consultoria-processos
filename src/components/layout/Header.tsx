@@ -24,13 +24,11 @@ export default function Header() {
       >
         Ir para o conteúdo
       </a>
-      <Container className="flex h-16 items-center justify-between gap-4">
+      <Container className="flex h-20 items-center justify-between gap-4">
         <a href="#inicio" className="flex items-center gap-2.5 font-semibold text-navy-950">
-          <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-navy-900 text-white">
-            <Settings className="h-5 w-5" aria-hidden="true" />
-          </span>
-          {siteConfig.name}
-        </a>
+  <img src="/public/images/logo.png.png" alt="" className="h-20 w-20" />
+  {siteConfig.name}
+</a>
 
         <nav aria-label="Principal" className="hidden items-center gap-7 lg:flex">
           {navItems.map((item) => (

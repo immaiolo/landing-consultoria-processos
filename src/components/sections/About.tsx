@@ -4,7 +4,7 @@ import { about } from '@/data/content';
 import Section from '@/components/ui/Section';
 
 export default function About() {
-  const icons = [GraduationCap, HardHat];
+  const credentialIcons = { estudo: GraduationCap, trabalho: HardHat };
   return (
     <Section id="sobre" title="Sobre mim">
       <div className="grid items-start gap-10 md:grid-cols-12 md:gap-14">
@@ -27,18 +27,20 @@ export default function About() {
           )}
         </div>
         <div className="md:col-span-8">
-          <div className="space-y-4 text-lg leading-relaxed">
+          <h3 className="text-2xl font-semibold text-navy-950">{siteConfig.owner}</h3>
+          <p className="mt-1 text-slate-500">Consultor em processos de produção</p>
+          <div className="mt-4 space-y-4 text-lg leading-relaxed">
             {about.paragraphs.map((p) => (
               <p key={p}>{p}</p>
             ))}
           </div>
           <ul className="mt-8 space-y-3">
-            {about.credentials.map((c, i) => {
-              const Icon = icons[i % icons.length];
+            {about.credentials.map(({ text, kind }) => {
+              const Icon = credentialIcons[kind];
               return (
-                <li key={c} className="flex items-center gap-3 font-medium text-navy-950">
+                <li key={text} className="flex items-center gap-3 font-medium text-navy-950">
                   <Icon className="h-5 w-5 shrink-0 text-navy-600" aria-hidden="true" />
-                  {c}
+                  {text}
                 </li>
               );
             })}

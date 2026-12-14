@@ -5,15 +5,15 @@
 const env = import.meta.env;
 
 export const siteConfig = {
-  name: 'Nome da Consultoria', // TODO: nome da consultoria
-  owner: 'Seu Nome', // TODO: seu nome (seção "Sobre mim")
+  name: 'MTS Consultoria', // TODO: nome da consultoria
+  owner: 'Matheus Maiolo', // TODO: seu nome (seção "Sobre mim")
   url: env.VITE_SITE_URL || 'https://www.seudominio.com.br',
   email: env.VITE_CONTACT_EMAIL || 'contato@seudominio.com.br', // TODO
   whatsappNumber: env.VITE_WHATSAPP_NUMBER || '5511900000000', // TODO: DDI + DDD + número
-  region: 'São Paulo (SP) e região', // TODO: confirmar cidade e região de atendimento
+  region: 'São Paulo (SP)', // TODO: confirmar cidade e região de atendimento
   whatsappMessage:
     'Olá! Vim pelo site e gostaria de conversar sobre melhoria de processos e organização na minha empresa.',
   contactEndpoint: env.VITE_CONTACT_ENDPOINT || '',
   /** Caminho da foto profissional em /public (ex.: '/images/foto-profissional.jpg'). */
-  aboutPhoto: '',
+  aboutPhoto: '/public/images/foto-profissional.jpg.jpeg',
 };

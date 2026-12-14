@@ -30,9 +30,9 @@ export default function Hero() {
             </Button>
           </div>
         </div>
-        <div className="mx-auto w-full max-w-sm lg:col-span-5 lg:max-w-none">
-          <ShadowBoard />
-        </div>
+        <div className="mx-auto hidden w-full max-w-sm lg:col-span-5 lg:block lg:max-w-none">
+  <ShadowBoard />
+</div>
       </Container>
     </section>
   );
